@@ -1,0 +1,4 @@
+algoritma fikirleri
+1. duplicate finder
+2. log parser
+3. text indexer
